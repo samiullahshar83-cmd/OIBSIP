@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sami | Web Developer</title>
+  <meta name="description" content="Portfolio of Sami, a software engineering student and freelance web developer.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <nav class="nav">
+      <ul>
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <p class="tag">Available for freelance work</p>
+        <h1>Hi, I'm Sami</h1>
+        <p class="role">Web Developer<span class="cursor">|</span></p>
+        <p class="intro">
+          I build websites for freelance clients and for my own projects. I'm a software
+          engineering student, so I care about clean code, simple design and pages that
+          work properly on a phone as well as a laptop.
+        </p>
+        <p class="meta">
+          <span>Based in Pakistan</span>
+          <span>Available now</span>
+        </p>
+        <div class="buttons">
+          <a href="#contact" class="btn btn-dark">Hire Me</a>
+          <a href="cv.pdf" class="btn btn-light" download>Download CV</a>
+        </div>
+        <div class="follow">
+          <span>Follow me:</span>
+          <a href="https://github.com/your-username" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/your-username" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Avatar placeholder. To use a real photo, replace the <svg> with:
+           <img src="images/avatar.jpg" alt="Photo of Sami"> -->
+      <div class="avatar">
+        <svg viewBox="0 0 100 120" aria-hidden="true">
+          <circle cx="50" cy="48" r="20"/>
+          <path d="M12 120c0-30 16-46 38-46s38 16 38 46Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About me</h2>
+      <p>
+        I'm a Software Engineering student at SZABIST and I take on freelance web
+        development work alongside my studies. I like turning a rough idea into a clean,
+        working website, and I'm comfortable on both the front end and the back end.
+        When I'm not coding, I make AI-generated video content.
+      </p>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skill-groups">
+        <div>
+          <h3>Front end</h3>
+          <ul>
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>JavaScript</li>
+            <li>React</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Back end</h3>
+          <ul>
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>Java</li>
+            <li>Spring Boot</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Database and tools</h3>
+          <ul>
+            <li>MySQL</li>
+            <li>Git</li>
+            <li>GitHub</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project">
+          <h3>NOVA Studio</h3>
+          <p>A five-page website for a creative agency, with Canvas particle animations and client-side routing between the pages.</p>
+          <a href="https://github.com/your-username/nova-studio">View on GitHub</a>
+        </article>
+        <article class="project">
+          <h3>Verity</h3>
+          <p>A news platform styled like a mix of CNN and Wikipedia, pulling its articles from a real news API.</p>
+          <a href="https://github.com/your-username/verity">View on GitHub</a>
+        </article>
+        <article class="project">
+          <h3>Trekt</h3>
+          <p>A landing page for a product management education brand, built with HTML and CSS.</p>
+          <a href="https://github.com/your-username/trekt">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Have a project in mind or want to work together? Send me an email and I'll get back to you.</p>
+      <ul class="contact-list">
+        <li><span>Name</span> Sami</li>
+        <li><span>Email</span> <a href="mailto:sami@example.com">sami@example.com</a></li>
+        <li><span>GitHub</span> <a href="https://github.com/your-username">github.com/your-username</a></li>
+        <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/your-username">linkedin.com/in/your-username</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sami. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
