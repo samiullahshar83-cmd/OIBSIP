@@ -1,28 +1,33 @@
-// Marks the nav link of the section you are currently reading.
-// Smooth scrolling itself is done in the CSS (scroll-behavior: smooth).
-
-var sections = document.querySelectorAll("main section");
-var links = document.querySelectorAll(".nav a");
+const sections = document.querySelectorAll("main section[id]");
+const links = document.querySelectorAll(".nav-links a[href^='#']");
+const menuToggle = document.querySelector(".menu-toggle");
+const navLinks = document.querySelector(".nav-links");
 
 function setActiveLink() {
-  var current = "home";
-  var position = window.scrollY + 160;
-
-  sections.forEach(function (section) {
-    if (section.offsetTop <= position) {
-      current = section.id;
-    }
+  let current = "home";
+  const position = window.scrollY + 150;
+  sections.forEach(section => {
+    if (section.offsetTop <= position) current = section.id;
   });
-
-  // the contact section is short, so also check if we hit the bottom of the page
   if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 2) {
     current = "contact";
   }
-
-  links.forEach(function (link) {
+  links.forEach(link => {
     link.classList.toggle("active", link.getAttribute("href") === "#" + current);
   });
 }
 
-window.addEventListener("scroll", setActiveLink);
+window.addEventListener("scroll", setActiveLink, { passive: true });
 setActiveLink();
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("open");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+  menuToggle.setAttribute("aria-label", isOpen ? "Close navigation" : "Open navigation");
+});
+
+links.forEach(link => link.addEventListener("click", () => {
+  navLinks.classList.remove("open");
+  menuToggle.setAttribute("aria-expanded", "false");
+  menuToggle.setAttribute("aria-label", "Open navigation");
+}));
