@@ -4,18 +4,26 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#101d2d">
-  <meta name="description" content="Samiullah Shar — Software Engineering student and aspiring front-end developer. Explore my skills, education and academic projects.">
-  <title>Samiullah Shar | Software Engineer</title>
+  <meta name="description" content="Samiullah Shar — Software Engineering student and front-end developer. Explore my skills, education and academic projects.">
+  <title>Samiullah Shar | Software Engineer & Front-End Developer</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#home">SS<span>.</span></a>
-      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <a class="brand" href="#home" aria-label="Samiullah Shar home">SS<span>.</span></a>
+
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
       <ul class="nav-links">
         <li><a class="active" href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
@@ -32,83 +40,274 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> SOFTWARE ENGINEERING STUDENT</p>
         <h1>Hi, I'm <span>Samiullah Shar.</span></h1>
-        <h2>Building my foundation in <span>web development.</span></h2>
-        <p class="hero-description">I'm a Software Engineering student at SZABIST University with a growing foundation in HTML, CSS and JavaScript. I enjoy turning ideas into clean, responsive web experiences and learning by building projects.</p>
+        <h2>Software Engineer <span>&amp; Front-End Developer</span></h2>
+        <p class="hero-description">
+          I'm a Software Engineering student at SZABIST University with an interest in
+          building clean, responsive websites and solving problems through code.
+          I'm continuously strengthening my programming fundamentals and developing
+          practical projects.
+        </p>
+
         <div class="hero-actions">
-          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
           <a class="button button-outline" href="mailto:samiullahshar83@gmail.com">Get in touch</a>
         </div>
+
         <div class="quick-facts">
-          <div><strong>2024 — Present</strong><span>BS Software Engineering</span></div>
-          <div><strong>Islamabad</strong><span>Pakistan</span></div>
+          <div>
+            <strong>2024 — Present</strong>
+            <span>BS Software Engineering</span>
+          </div>
+          <div>
+            <strong>Islamabad</strong>
+            <span>Pakistan</span>
+          </div>
         </div>
       </div>
+
       <div class="hero-visual">
         <div class="photo-frame">
-          <img src="images/samiullah-shar.webp" alt="Professional portrait of Samiullah Shar">
+          <img
+            src="images/samiullah-shar.webp"
+            alt="Professional portrait of Samiullah Shar"
+            width="600"
+            height="700"
+          >
         </div>
-        <div class="photo-note"><span class="note-mark">✳</span><div><strong>Samiullah Shar</strong><small>Future-focused. Always learning.</small></div></div>
-        <span class="visual-orbit orbit-one"></span><span class="visual-orbit orbit-two"></span>
+
+        <div class="photo-note">
+          <span class="note-mark" aria-hidden="true">✳</span>
+          <div>
+            <strong>Samiullah Shar</strong>
+            <small>Always learning. Always building.</small>
+          </div>
+        </div>
+
+        <span class="visual-orbit orbit-one" aria-hidden="true"></span>
+        <span class="visual-orbit orbit-two" aria-hidden="true"></span>
       </div>
     </section>
 
     <section id="about" class="section container">
-      <div class="section-heading"><p class="eyebrow">A LITTLE INTRODUCTION</p><h2>About <span>me</span></h2></div>
+      <div class="section-heading">
+        <p class="eyebrow">A LITTLE INTRODUCTION</p>
+        <h2>About <span>me</span></h2>
+      </div>
+
       <div class="about-grid">
-        <p class="about-lead">Curious by nature. A developer in progress. Focused on getting the fundamentals right.</p>
+        <p class="about-lead">
+          Curious by nature. Focused on strong fundamentals and building useful things.
+        </p>
+
         <div class="about-detail">
-          <p>I'm pursuing a Bachelor of Science in Software Engineering at SZABIST University. My current focus is front-end development, where I'm strengthening my HTML and CSS skills while learning JavaScript.</p>
-          <p>Alongside web development, my academic work has introduced me to C++, object-oriented programming, data structures and digital logic design. I enjoy coding, chess, experimenting with technology and building projects that help me learn.</p>
-          <div class="about-tags"><span>Problem solving</span><span>Continuous learning</span><span>Creative thinking</span></div>
+          <p>
+            I'm pursuing a Bachelor of Science in Software Engineering at SZABIST
+            University. I enjoy learning how software works, writing code and
+            turning ideas into practical projects.
+          </p>
+          <p>
+            My interests include front-end development, programming, object-oriented
+            design and problem solving. I am continuously improving my technical
+            skills through coursework, self-learning and hands-on practice.
+          </p>
+
+          <div class="about-tags">
+            <span>Problem Solving</span>
+            <span>Continuous Learning</span>
+            <span>Creative Thinking</span>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="skills" class="section section-muted">
       <div class="container">
-        <div class="section-heading"><p class="eyebrow">WHAT I'M LEARNING</p><h2>Skills & <span>knowledge</span></h2><p class="section-subtitle">A practical foundation built through coursework, personal learning and projects.</p></div>
+        <div class="section-heading">
+          <p class="eyebrow">WHAT I WORK WITH</p>
+          <h2>Skills &amp; <span>knowledge</span></h2>
+          <p class="section-subtitle">
+            Programming languages, web technologies and computer science fundamentals.
+          </p>
+        </div>
+
         <div class="skills-grid">
-          <article class="skill-card"><div class="skill-icon">01</div><h3>Web development</h3><div class="skill-pills"><span>HTML5</span><span>CSS3</span><span>JavaScript <small>Learning</small></span><span>Responsive Web Design</span></div></article>
-          <article class="skill-card"><div class="skill-icon">02</div><h3>Programming</h3><div class="skill-pills"><span>C++</span><span>Object-Oriented Programming</span><span>Data Structures <small>Basic</small></span></div></article>
-          <article class="skill-card"><div class="skill-icon">03</div><h3>Core concepts</h3><div class="skill-pills"><span>Computer Science Fundamentals</span><span>Problem Solving</span><span>Digital Logic Design</span></div></article>
+          <article class="skill-card">
+            <span class="skill-number">01</span>
+            <h3>Web Development</h3>
+            <div class="skill-pills">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript <small>Learning</small></span>
+              <span>Responsive Web Design</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number">02</span>
+            <h3>Programming Languages</h3>
+            <div class="skill-pills">
+              <span>Java</span>
+              <span>Python</span>
+              <span>C++</span>
+            </div>
+          </article>
+
+          <article class="skill-card">
+            <span class="skill-number">03</span>
+            <h3>Core Concepts</h3>
+            <div class="skill-pills">
+              <span>Object-Oriented Programming (OOP)</span>
+              <span>Data Structures &amp; Algorithms (DSA)</span>
+              <span>Problem Solving</span>
+              <span>Computer Science Fundamentals</span>
+              <span>Digital Logic Design</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <section id="education" class="section container">
-      <div class="section-heading"><p class="eyebrow">MY ACADEMIC JOURNEY</p><h2><span>Education</span></h2></div>
+      <div class="section-heading">
+        <p class="eyebrow">MY ACADEMIC JOURNEY</p>
+        <h2><span>Education</span></h2>
+      </div>
+
       <article class="education-card">
-        <div class="education-date">2024 — PRESENT</div>
-        <div><h3>Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST)</h3><p class="degree">Bachelor of Science in Software Engineering</p><p class="education-note">Currently studying software engineering, programming, computer science fundamentals and software development concepts.</p></div>
-        <div class="cgpa"><strong>2.72</strong><span>CGPA / 4.0</span></div>
+        <p class="education-date">2024 — PRESENT</p>
+        <div class="education-details">
+          <h3>
+            Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST)
+          </h3>
+          <p class="degree">Bachelor of Science in Software Engineering</p>
+          <p class="education-note">
+            Studying software engineering, programming, computer science fundamentals
+            and software development concepts.
+          </p>
+        </div>
       </article>
     </section>
 
     <section id="projects" class="section section-muted">
       <div class="container">
-        <div class="section-heading"><p class="eyebrow">LEARNING BY BUILDING</p><h2>Academic <span>projects</span></h2><p class="section-subtitle">Selected university projects from my programming and engineering coursework.</p></div>
+        <div class="section-heading">
+          <p class="eyebrow">LEARNING BY BUILDING</p>
+          <h2>Academic <span>projects</span></h2>
+          <p class="section-subtitle">
+            Selected university projects from my programming and engineering coursework.
+          </p>
+        </div>
+
         <div class="project-grid">
-          <article class="project-card"><div class="project-top"><span>01 / C++</span><span>OCT 2025</span></div><h3>Console-Based Task Management System</h3><p>Developed a console-based task manager in C++ during the third semester, with task creation, deletion and status tracking.</p><div class="project-tags"><span>C++</span><span>DSA</span><span>File handling</span></div></article>
-          <article class="project-card"><div class="project-top"><span>02 / DIGITAL LOGIC</span><span>MAR 2025</span></div><h3>Electronic Voting Machine</h3><p>Designed a logic-based electronic voting mechanism using digital circuits as part of a Digital Logic Design laboratory project.</p><div class="project-tags"><span>Digital circuits</span><span>Logic design</span></div></article>
-          <article class="project-card"><div class="project-top"><span>03 / OOP</span><span>FEB 2025</span></div><h3>Animal Guessing Game</h3><p>Created an interactive animal guessing game in C++ using object-oriented concepts, including classes, inheritance and decision-making logic.</p><div class="project-tags"><span>C++</span><span>OOP</span><span>Problem solving</span></div></article>
+          <article class="project-card">
+            <div class="project-top">
+              <span>01 / C++</span>
+              <span>OCT 2025</span>
+            </div>
+            <h3>Console-Based Task Management System</h3>
+            <p>
+              Developed a console-based task manager in C++ during the third semester,
+              with task creation, deletion and status tracking.
+            </p>
+            <div class="project-tags">
+              <span>C++</span>
+              <span>DSA</span>
+              <span>File Handling</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span>02 / DIGITAL LOGIC</span>
+              <span>MAR 2025</span>
+            </div>
+            <h3>Electronic Voting Machine</h3>
+            <p>
+              Designed a logic-based electronic voting mechanism using digital
+              circuits as part of a Digital Logic Design laboratory project.
+            </p>
+            <div class="project-tags">
+              <span>Digital Circuits</span>
+              <span>Logic Design</span>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span>03 / OOP</span>
+              <span>FEB 2025</span>
+            </div>
+            <h3>Animal Guessing Game</h3>
+            <p>
+              Created an interactive animal guessing game in C++ using object-oriented
+              concepts, including classes, inheritance and decision-making logic.
+            </p>
+            <div class="project-tags">
+              <span>C++</span>
+              <span>OOP</span>
+              <span>Problem Solving</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
     <section id="interests" class="section container interests-section">
-      <div class="section-heading"><p class="eyebrow">OUTSIDE THE CODE</p><h2>Interests & <span>hobbies</span></h2></div>
-      <div class="interest-list"><span>⌘ Coding</span><span>♟ Chess</span><span>✳ Tech-related projects</span><span>⚡ Vibe coding</span><span>⌨ Typing</span></div>
+      <div class="section-heading">
+        <p class="eyebrow">OUTSIDE THE CODE</p>
+        <h2>Interests &amp; <span>hobbies</span></h2>
+      </div>
+
+      <div class="interest-list">
+        <span>Coding</span>
+        <span>Chess</span>
+        <span>Tech Projects</span>
+        <span>Vibe Coding</span>
+        <span>Typing</span>
+      </div>
     </section>
 
     <section id="contact" class="contact-section">
       <div class="container contact-inner">
-        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have an opportunity<br>or an idea? <span>Let's talk.</span></h2><p class="contact-copy">I'm always interested in learning, collaborating and connecting with people in technology.</p></div>
-        <div class="contact-card"><span class="contact-label">EMAIL ME</span><a class="email-link" href="mailto:samiullahshar83@gmail.com">samiullahshar83@gmail.com ↗</a><span class="contact-label">FIND ME ON GITHUB</span><a href="https://github.com/samiullahshar83-cmd" target="_blank" rel="noopener noreferrer">github.com/samiullahshar83-cmd ↗</a><span class="contact-label">LOCATION</span><p>Sector I-8, Islamabad, Pakistan</p><a class="button button-light" href="mailto:samiullahshar83@gmail.com">Send an email</a></div>
+        <div>
+          <p class="eyebrow">LET'S CONNECT</p>
+          <h2>Have an opportunity<br>or an idea? <span>Let's talk.</span></h2>
+          <p class="contact-copy">
+            I'm always interested in learning, collaborating and connecting with
+            people in technology.
+          </p>
+        </div>
+
+        <div class="contact-card">
+          <span class="contact-label">EMAIL ME</span>
+          <a class="email-link" href="mailto:samiullahshar83@gmail.com">
+            samiullahshar83@gmail.com ↗
+          </a>
+
+          <span class="contact-label">FIND ME ON GITHUB</span>
+          <a href="https://github.com/samiullahshar83-cmd" target="_blank" rel="noopener noreferrer">
+            github.com/samiullahshar83-cmd ↗
+          </a>
+
+          <span class="contact-label">LOCATION</span>
+          <p>Sector I-8, Islamabad, Pakistan</p>
+
+          <a class="button button-light" href="mailto:samiullahshar83@gmail.com">
+            Send an email
+          </a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="footer"><div class="container"><a class="brand" href="#home">SS<span>.</span></a><p>Designed and built by Samiullah Shar.</p><span>© 2026 Samiullah Shar</span></div></footer>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home">SS<span>.</span></a>
+      <p>Designed and built by Samiullah Shar.</p>
+      <span>© 2026 Samiullah Shar</span>
+    </div>
+  </footer>
+
   <script src="script.js"></script>
 </body>
 </html>
