@@ -1,0 +1,147 @@
+:root {
+  --bg: #e9f0f4;
+  --surface: #ffffff;
+  --ink: #17303f;
+  --muted: #5b7080;
+  --line: #c9d6de;
+  --accent: #1f6f9f;
+  --error: #b3261e;
+  --error-bg: #fdeceb;
+  --cold: #2a7de1;
+  --hot: #e8602c;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #12202a;
+    --surface: #1b2d39;
+    --ink: #e6eef3;
+    --muted: #9bb0bd;
+    --line: #35505f;
+    --accent: #5fb3e6;
+    --error: #ff8a80;
+    --error-bg: #3a1f1d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+html, body { height: 100%; }
+
+body {
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  line-height: 1.5;
+}
+
+.card {
+  width: 100%;
+  max-width: 30rem;
+  padding: 2rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  text-align: center;
+}
+
+h1 { margin: 0 0 0.25rem; font-size: 1.7rem; letter-spacing: -0.01em; }
+.intro { margin: 0 0 1.5rem; color: var(--muted); }
+
+form { text-align: left; }
+
+label[for="temp-input"], legend {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+}
+
+#temp-input {
+  width: 100%;
+  padding: 0.75rem 0.9rem;
+  font-size: 1.25rem;
+  color: var(--ink);
+  background: var(--bg);
+  border: 2px solid var(--line);
+  border-radius: 8px;
+}
+
+#temp-input:focus-visible { outline: 3px solid var(--accent); outline-offset: 1px; border-color: var(--accent); }
+#temp-input[aria-invalid="true"] { border-color: var(--error); background: var(--error-bg); }
+
+.error {
+  min-height: 1.5rem;
+  margin: 0.35rem 0 0.75rem;
+  color: var(--error);
+  font-size: 0.92rem;
+}
+
+fieldset { margin: 0 0 1.25rem; padding: 0; border: 0; }
+legend { padding: 0; }
+
+.units { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.units input { position: absolute; opacity: 0; pointer-events: none; }
+
+.units label {
+  flex: 1 1 auto;
+  padding: 0.55rem 0.8rem;
+  text-align: center;
+  font-size: 0.95rem;
+  border: 2px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.units input:checked + label { border-color: var(--accent); background: var(--accent); color: #fff; }
+.units input:focus-visible + label { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+button {
+  width: 100%;
+  padding: 0.8rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--accent);
+  border: 0;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover { filter: brightness(1.1); }
+button:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+
+.results {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+}
+
+dl { margin: 0; flex: 1; }
+.row { display: flex; justify-content: space-between; align-items: baseline; padding: 0.5rem 0; border-bottom: 1px solid var(--line); }
+.row:last-child { border-bottom: 0; }
+dt { color: var(--muted); }
+dd { margin: 0; font-size: 1.4rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+
+/* Thermometer gauge: the one visual flourish */
+.gauge { position: relative; width: 28px; height: 150px; flex: none; }
+.tube { position: absolute; top: 0; left: 6px; width: 16px; height: 136px; background: var(--bg); border: 2px solid var(--line); border-radius: 8px 8px 0 0; overflow: hidden; }
+.mercury { position: absolute; bottom: 0; left: 0; width: 100%; height: 0; background: var(--cold); transition: height 0.5s ease, background-color 0.5s ease; }
+.bulb { position: absolute; bottom: 0; left: 0; width: 28px; height: 28px; background: var(--cold); border-radius: 50%; border: 2px solid var(--line); transition: background-color 0.5s ease; }
+
+@media (prefers-reduced-motion: reduce) {
+  .mercury, .bulb { transition: none; }
+}
+
+@media (max-width: 26rem) {
+  .card { padding: 1.25rem; }
+  .units label { flex-basis: 100%; }
+}

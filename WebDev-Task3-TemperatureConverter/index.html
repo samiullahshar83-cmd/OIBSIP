@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Temperature Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Temperature Converter</h1>
+    <p class="intro">Enter a temperature, choose its unit, and see it in all three scales.</p>
+
+    <form id="converter-form" novalidate>
+      <label for="temp-input">Temperature value</label>
+      <input
+        type="text"
+        id="temp-input"
+        inputmode="decimal"
+        autocomplete="off"
+        placeholder="e.g. 36.6"
+        aria-describedby="error-msg"
+        aria-invalid="false"
+      >
+      <p id="error-msg" class="error" role="alert" aria-live="polite"></p>
+
+      <fieldset>
+        <legend>Convert from</legend>
+        <div class="units">
+          <input type="radio" name="unit" id="unit-c" value="C" checked>
+          <label for="unit-c">Celsius (°C)</label>
+
+          <input type="radio" name="unit" id="unit-f" value="F">
+          <label for="unit-f">Fahrenheit (°F)</label>
+
+          <input type="radio" name="unit" id="unit-k" value="K">
+          <label for="unit-k">Kelvin (K)</label>
+        </div>
+      </fieldset>
+
+      <button type="submit" id="convert-btn">Convert</button>
+    </form>
+
+    <section class="results" aria-live="polite">
+      <div class="gauge" aria-hidden="true">
+        <div class="tube"><div class="mercury" id="mercury"></div></div>
+        <div class="bulb" id="bulb"></div>
+      </div>
+      <dl id="result-list">
+        <div class="row"><dt>Celsius</dt><dd id="out-c">—</dd></div>
+        <div class="row"><dt>Fahrenheit</dt><dd id="out-f">—</dd></div>
+        <div class="row"><dt>Kelvin</dt><dd id="out-k">—</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
