@@ -3,154 +3,112 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sami | Web Developer</title>
-  <meta name="description" content="Portfolio of Sami, a software engineering student and freelance web developer.">
-
+  <meta name="theme-color" content="#101d2d">
+  <meta name="description" content="Samiullah Shar — Software Engineering student and aspiring front-end developer. Explore my skills, education and academic projects.">
+  <title>Samiullah Shar | Software Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
-  <header>
-    <nav class="nav">
-      <ul>
-        <li><a href="#home" class="active">Home</a></li>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">SS<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <ul class="nav-links">
+        <li><a class="active" href="#home">Home</a></li>
         <li><a href="#about">About</a></li>
         <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a class="nav-contact" href="#contact">Contact</a></li>
       </ul>
     </nav>
   </header>
 
   <main>
-
-    <!-- HERO -->
-    <section id="home" class="hero">
-      <div class="hero-text">
-        <p class="tag">Available for freelance work</p>
-        <h1>Hi, I'm Sami</h1>
-        <p class="role">Web Developer<span class="cursor">|</span></p>
-        <p class="intro">
-          I build websites for freelance clients and for my own projects. I'm a software
-          engineering student, so I care about clean code, simple design and pages that
-          work properly on a phone as well as a laptop.
-        </p>
-        <p class="meta">
-          <span>Based in Pakistan</span>
-          <span>Available now</span>
-        </p>
-        <div class="buttons">
-          <a href="#contact" class="btn btn-dark">Hire Me</a>
-          <a href="cv.pdf" class="btn btn-light" download>Download CV</a>
+    <section id="home" class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> SOFTWARE ENGINEERING STUDENT</p>
+        <h1>Hi, I'm <span>Samiullah Shar.</span></h1>
+        <h2>Building my foundation in <span>web development.</span></h2>
+        <p class="hero-description">I'm a Software Engineering student at SZABIST University with a growing foundation in HTML, CSS and JavaScript. I enjoy turning ideas into clean, responsive web experiences and learning by building projects.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">Explore my work <span>↗</span></a>
+          <a class="button button-outline" href="mailto:samiullahshar83@gmail.com">Get in touch</a>
         </div>
-        <div class="follow">
-          <span>Follow me:</span>
-          <a href="https://github.com/your-username" aria-label="GitHub">
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.76 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.59.23 2.76.11 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.7 5.4-5.27 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-          </a>
-          <a href="https://www.linkedin.com/in/your-username" aria-label="LinkedIn">
-            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>
-          </a>
+        <div class="quick-facts">
+          <div><strong>2024 — Present</strong><span>BS Software Engineering</span></div>
+          <div><strong>Islamabad</strong><span>Pakistan</span></div>
         </div>
       </div>
-
-      <!-- Avatar placeholder. To use a real photo, replace the <svg> with:
-           <img src="images/avatar.jpg" alt="Photo of Sami"> -->
-      <div class="avatar">
-        <svg viewBox="0 0 100 120" aria-hidden="true">
-          <circle cx="50" cy="48" r="20"/>
-          <path d="M12 120c0-30 16-46 38-46s38 16 38 46Z"/>
-        </svg>
+      <div class="hero-visual">
+        <div class="photo-frame">
+          <img src="images/samiullah-shar.webp" alt="Professional portrait of Samiullah Shar">
+        </div>
+        <div class="photo-note"><span class="note-mark">✳</span><div><strong>Samiullah Shar</strong><small>Future-focused. Always learning.</small></div></div>
+        <span class="visual-orbit orbit-one"></span><span class="visual-orbit orbit-two"></span>
       </div>
     </section>
 
-    <!-- ABOUT -->
-    <section id="about">
-      <h2>About me</h2>
-      <p>
-        I'm a Software Engineering student at SZABIST and I take on freelance web
-        development work alongside my studies. I like turning a rough idea into a clean,
-        working website, and I'm comfortable on both the front end and the back end.
-        When I'm not coding, I make AI-generated video content.
-      </p>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="skill-groups">
-        <div>
-          <h3>Front end</h3>
-          <ul>
-            <li>HTML5</li>
-            <li>CSS3</li>
-            <li>JavaScript</li>
-            <li>React</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Back end</h3>
-          <ul>
-            <li>Node.js</li>
-            <li>Express</li>
-            <li>Java</li>
-            <li>Spring Boot</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Database and tools</h3>
-          <ul>
-            <li>MySQL</li>
-            <li>Git</li>
-            <li>GitHub</li>
-          </ul>
+    <section id="about" class="section container">
+      <div class="section-heading"><p class="eyebrow">A LITTLE INTRODUCTION</p><h2>About <span>me</span></h2></div>
+      <div class="about-grid">
+        <p class="about-lead">Curious by nature. A developer in progress. Focused on getting the fundamentals right.</p>
+        <div class="about-detail">
+          <p>I'm pursuing a Bachelor of Science in Software Engineering at SZABIST University. My current focus is front-end development, where I'm strengthening my HTML and CSS skills while learning JavaScript.</p>
+          <p>Alongside web development, my academic work has introduced me to C++, object-oriented programming, data structures and digital logic design. I enjoy coding, chess, experimenting with technology and building projects that help me learn.</p>
+          <div class="about-tags"><span>Problem solving</span><span>Continuous learning</span><span>Creative thinking</span></div>
         </div>
       </div>
     </section>
 
-    <!-- PROJECTS -->
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="project-grid">
-        <article class="project">
-          <h3>NOVA Studio</h3>
-          <p>A five-page website for a creative agency, with Canvas particle animations and client-side routing between the pages.</p>
-          <a href="https://github.com/your-username/nova-studio">View on GitHub</a>
-        </article>
-        <article class="project">
-          <h3>Verity</h3>
-          <p>A news platform styled like a mix of CNN and Wikipedia, pulling its articles from a real news API.</p>
-          <a href="https://github.com/your-username/verity">View on GitHub</a>
-        </article>
-        <article class="project">
-          <h3>Trekt</h3>
-          <p>A landing page for a product management education brand, built with HTML and CSS.</p>
-          <a href="https://github.com/your-username/trekt">View on GitHub</a>
-        </article>
+    <section id="skills" class="section section-muted">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">WHAT I'M LEARNING</p><h2>Skills & <span>knowledge</span></h2><p class="section-subtitle">A practical foundation built through coursework, personal learning and projects.</p></div>
+        <div class="skills-grid">
+          <article class="skill-card"><div class="skill-icon">01</div><h3>Web development</h3><div class="skill-pills"><span>HTML5</span><span>CSS3</span><span>JavaScript <small>Learning</small></span><span>Responsive Web Design</span></div></article>
+          <article class="skill-card"><div class="skill-icon">02</div><h3>Programming</h3><div class="skill-pills"><span>C++</span><span>Object-Oriented Programming</span><span>Data Structures <small>Basic</small></span></div></article>
+          <article class="skill-card"><div class="skill-icon">03</div><h3>Core concepts</h3><div class="skill-pills"><span>Computer Science Fundamentals</span><span>Problem Solving</span><span>Digital Logic Design</span></div></article>
+        </div>
       </div>
     </section>
 
-    <!-- CONTACT -->
-    <section id="contact">
-      <h2>Contact</h2>
-      <p>Have a project in mind or want to work together? Send me an email and I'll get back to you.</p>
-      <ul class="contact-list">
-        <li><span>Name</span> Sami</li>
-        <li><span>Email</span> <a href="mailto:sami@example.com">sami@example.com</a></li>
-        <li><span>GitHub</span> <a href="https://github.com/your-username">github.com/your-username</a></li>
-        <li><span>LinkedIn</span> <a href="https://www.linkedin.com/in/your-username">linkedin.com/in/your-username</a></li>
-      </ul>
+    <section id="education" class="section container">
+      <div class="section-heading"><p class="eyebrow">MY ACADEMIC JOURNEY</p><h2><span>Education</span></h2></div>
+      <article class="education-card">
+        <div class="education-date">2024 — PRESENT</div>
+        <div><h3>Shaheed Zulfikar Ali Bhutto Institute of Science and Technology (SZABIST)</h3><p class="degree">Bachelor of Science in Software Engineering</p><p class="education-note">Currently studying software engineering, programming, computer science fundamentals and software development concepts.</p></div>
+        <div class="cgpa"><strong>2.72</strong><span>CGPA / 4.0</span></div>
+      </article>
     </section>
 
+    <section id="projects" class="section section-muted">
+      <div class="container">
+        <div class="section-heading"><p class="eyebrow">LEARNING BY BUILDING</p><h2>Academic <span>projects</span></h2><p class="section-subtitle">Selected university projects from my programming and engineering coursework.</p></div>
+        <div class="project-grid">
+          <article class="project-card"><div class="project-top"><span>01 / C++</span><span>OCT 2025</span></div><h3>Console-Based Task Management System</h3><p>Developed a console-based task manager in C++ during the third semester, with task creation, deletion and status tracking.</p><div class="project-tags"><span>C++</span><span>DSA</span><span>File handling</span></div></article>
+          <article class="project-card"><div class="project-top"><span>02 / DIGITAL LOGIC</span><span>MAR 2025</span></div><h3>Electronic Voting Machine</h3><p>Designed a logic-based electronic voting mechanism using digital circuits as part of a Digital Logic Design laboratory project.</p><div class="project-tags"><span>Digital circuits</span><span>Logic design</span></div></article>
+          <article class="project-card"><div class="project-top"><span>03 / OOP</span><span>FEB 2025</span></div><h3>Animal Guessing Game</h3><p>Created an interactive animal guessing game in C++ using object-oriented concepts, including classes, inheritance and decision-making logic.</p><div class="project-tags"><span>C++</span><span>OOP</span><span>Problem solving</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="interests" class="section container interests-section">
+      <div class="section-heading"><p class="eyebrow">OUTSIDE THE CODE</p><h2>Interests & <span>hobbies</span></h2></div>
+      <div class="interest-list"><span>⌘ Coding</span><span>♟ Chess</span><span>✳ Tech-related projects</span><span>⚡ Vibe coding</span><span>⌨ Typing</span></div>
+    </section>
+
+    <section id="contact" class="contact-section">
+      <div class="container contact-inner">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have an opportunity<br>or an idea? <span>Let's talk.</span></h2><p class="contact-copy">I'm always interested in learning, collaborating and connecting with people in technology.</p></div>
+        <div class="contact-card"><span class="contact-label">EMAIL ME</span><a class="email-link" href="mailto:samiullahshar83@gmail.com">samiullahshar83@gmail.com ↗</a><span class="contact-label">FIND ME ON GITHUB</span><a href="https://github.com/samiullahshar83-cmd" target="_blank" rel="noopener noreferrer">github.com/samiullahshar83-cmd ↗</a><span class="contact-label">LOCATION</span><p>Sector I-8, Islamabad, Pakistan</p><a class="button button-light" href="mailto:samiullahshar83@gmail.com">Send an email</a></div>
+      </div>
+    </section>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Sami. All rights reserved.</p>
-  </footer>
-
+  <footer class="footer"><div class="container"><a class="brand" href="#home">SS<span>.</span></a><p>Designed and built by Samiullah Shar.</p><span>© 2026 Samiullah Shar</span></div></footer>
   <script src="script.js"></script>
 </body>
 </html>
