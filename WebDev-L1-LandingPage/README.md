@@ -37,4 +37,4 @@ WebDev-L1-LandingPage/
 ![Mobile view](screenshots/mobile.png)
 
 ## What I learned
-(Write 2 or 3 lines in your own words.)
+Through this project, I learned how to build a responsive landing page using HTML5 and CSS3. I improved my understanding of Flexbox, CSS Grid, navigation bars, and responsive design for different screen sizes. I also learned how to maintain consistent colours, typography, spacing, and overall visual appearance throughout a website.
