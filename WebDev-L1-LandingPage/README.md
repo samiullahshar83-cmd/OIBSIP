@@ -19,9 +19,3 @@ A responsive, static product landing page built with semantic **HTML5** and **CS
 - HTML5
 - CSS3 (Flexbox, CSS Grid, Custom Properties, Media Queries)
 
-## Screenshots
-### Desktop View
-![Desktop Screenshot](./screenshot-desktop.png)
-
-### Mobile View
-![Mobile Screenshot](./screenshot-mobile.png)
