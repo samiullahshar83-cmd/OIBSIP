@@ -1,7 +1,7 @@
 # Little Larder: Online Food Store Landing Page
 
 **OIBSIP · Web Development · Level 1 · Task 1**
-Built by: [Your Full Name]
+Built by: Muhammad Samiullah
 
 A responsive, static landing page for a made-up online food store. HTML5 and CSS3 only, no JavaScript.
 
