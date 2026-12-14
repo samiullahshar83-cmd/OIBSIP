@@ -2,9 +2,6 @@
 
 A responsive, static product landing page built with semantic **HTML5** and **CSS3** for **Task 1 (Level 1)** of the Oasis Infobyte Web Development & Designing Internship (`OIBSIP`).
 
-## Live Preview
-- **Live Demo:** https://samiullahshar83-cmd.github.io/OIBSIP/WebDev-L1-LandingPage/
-
 ## Features Implemented
 - **Sticky Navigation Bar:** Fixed-top header with smooth-scrolling anchor links (`Features`, `About`, `Testimonials`, `Contact`) and CTA button.
 - **Hero Section:** Clear headline, value proposition subheadline, primary/secondary call-to-action buttons, and a pure-CSS sprint board preview card.
